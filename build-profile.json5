@@ -1,0 +1,56 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/thomashe/.ohos/config/default_TomWeather_HarmonyOS_9-lxurmJx97cgJa3JerOadl5019E8ik3tEqTgOCN794=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001BFF04BC4E66E6CA0D69CED5216AF42ACE9017DDD57AF3CEADED457991ED0AEE88178B2D49C7A6B4",
+          "profile": "/Users/thomashe/.ohos/config/default_TomWeather_HarmonyOS_9-lxurmJx97cgJa3JerOadl5019E8ik3tEqTgOCN794=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/thomashe/.ohos/config/default_TomWeather_HarmonyOS_9-lxurmJx97cgJa3JerOadl5019E8ik3tEqTgOCN794=.p12",
+          "storePassword": "0000001B097F04033BAE9FF5414355F27324DB6F6DAAC71EA95DF34DC6E6DCBFB45401A1FAA70E2C658FC1"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "6.0.2(22)",
+        "compatibleSdkVersion": "6.0.0(20)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    }
+  ]
+}
